@@ -1,0 +1,14 @@
+{
+    "Year": {
+        "type": "integer",
+        "meaning": "Calendar year between 2001 and 2020"
+    },
+    "Primary_Enrollment": {
+        "type": "float",
+        "meaning": "Number of pupils enrolled in primary education in Mexico in that year"
+    },
+    "GDP_per_capita": {
+        "type": "float",
+        "meaning": "Gross Domestic Product per capita in current US dollars for Mexico in that year"
+    }
+}
